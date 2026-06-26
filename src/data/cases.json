@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Incidente Norte",
+    "description": "Movimiento sospechoso detectado.",
+    "date": "2026-06-24",
+    "latitude": 4.6482837,
+    "longitude": -74.2478945,
+    "image": "https://picsum.photos/300",
+    "status": "critical",
+    "city": "Bogotá"
+  },
+  {
+    "id": 2,
+    "name": "Incidente Sur",
+    "description": "Vehículo abandonado.",
+    "date": "2026-06-23",
+    "latitude": 4.60971,
+    "longitude": -74.08175,
+    "image": "https://picsum.photos/301",
+    "status": "resolved",
+    "city": "Bogotá"
+  },
+  {
+    "id": 3,
+    "name": "Incidente Este",
+    "description": "Actividad inusual en la zona.",
+    "date": "2026-06-22",
+    "latitude": 4.7109886,
+    "longitude": -74.072092,
+    "image": "https://picsum.photos/302",
+    "status": "active",
+    "city": "Bogotá"
+  },
+  {
+    "id": 4,
+    "name": "Incidente Oeste",
+    "description": "Alarma de seguridad activada.",
+    "date": "2026-06-21",
+    "latitude": 4.635,
+    "longitude": -74.082,
+    "image": "https://picsum.photos/303",
+    "status": "critical",
+    "city": "Bogotá"
+  }
+]

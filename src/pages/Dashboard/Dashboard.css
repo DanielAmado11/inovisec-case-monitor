@@ -1,0 +1,15 @@
+.dashboard {
+  display: flex;
+
+  height: 100vh;
+}
+
+.left {
+  flex: 2;
+}
+
+.right {
+  flex: 1;
+
+  border-left: 1px solid #ddd;
+}
